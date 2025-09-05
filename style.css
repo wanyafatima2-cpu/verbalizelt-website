@@ -1,0 +1,324 @@
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Raleway";
+}
+
+header {
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: baseline;
+  border-bottom: 1px solid gray;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+header ol {
+  display: flex;
+  list-style: none;
+  font-size: 14px;
+  gap: 30px;
+}
+
+header ol li{
+    cursor: pointer;
+}
+
+header ol li:hover{
+    font-weight: 700;
+    transition: all ease 0.4s;
+}
+
+header h1 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+header button {
+  background-color: #ffce31;
+  width: 120px;
+  height: 35px;
+  border-radius: 100px;
+  border: none;
+  font-size: smaller;
+  font-weight: 700;
+  font-family: "Raleway";
+  cursor: pointer;
+}
+
+header button:hover{
+     background-color: #f8de87;
+    transition: all ease 0.5s;
+}
+
+.hero{
+    display: flex;
+        justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 65px;
+}
+.hero img{
+    width: 500px;
+}
+
+
+#text{
+    width: 50%;
+}
+
+#text h1{
+        font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 0;
+    width: 70%;
+    
+}
+
+#text p{
+font-size: 14px;
+line-height: 22px;
+width: 70%;
+
+}
+
+.form{
+        display: flex;
+    justify-content: normal;
+    align-items: center;
+    gap: 10px;
+}
+
+.form input{
+    background-color: #F5F5F5;
+        border: none;
+    width: 300px;
+    height: 49px;
+    padding-left: 16px;
+    border-radius: 100px;
+    color: #717171;
+    font-family: "Raleway";
+}
+
+.form button{
+        width: 130px;
+    height: 45px;
+    border-radius: 100px;
+    border: none;
+    background-color: #FFCE31;
+    font-family: 'Raleway';
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.form button:hover{
+    background-color: #f8de87;
+    transition: all ease 0.5s;
+    
+}
+
+.student img{
+    width: 100px;
+}
+
+.images{
+        display: flex;
+    justify-content: space-around;
+    align-items: center;
+        padding: 30px;
+    border-bottom: 1px solid gray;
+}
+
+.student{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.student h4{
+    font-weight: 200;
+    font-size: 15px;
+}
+
+
+.icons img{
+    width: 75px;
+}
+
+.icons img:first-child{
+    width: 70px;
+}
+
+.icons{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+
+
+.text{
+        display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 60px;
+}
+
+.page2{
+    padding: 30px;
+}
+
+.page2 h1{
+    font-weight: 700;
+    font-size: 32px;
+    width: 30%;
+    margin-left: 50px;
+}
+
+.page2 p{
+    font-size: 14px;
+    width: 22%;
+    margin-right: 50px;
+}
+
+.mob1{
+    width: 24%;
+    height: 50%;
+    background-color: #FFF0BF;
+    border-radius: 35px;
+    padding: 40px;
+}
+
+.mob1 h3{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.mob1 p{
+    text-align: center;
+    font-size: 14px;
+    width: 100%;
+    margin: 0;
+}
+
+.mob1 img{
+           width: 265px;
+    height: 277px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    top: 40px;
+}
+
+.mob{
+        display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.map{
+    padding: 20px;
+}
+
+.map img{
+    width: 1000px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    
+}
+
+.map h1{
+    text-align: center;
+    font-weight: 700;
+        margin-bottom: 0;
+        font-size: 40px;
+
+}
+
+.map p{
+    text-align: center;
+    font-size: 14px;
+}
+
+.numbers{
+    display: flex;
+        justify-content: space-around;
+    align-items: center;
+}
+
+.num1 h1{
+    font-weight: 700;
+    font-size: 50px;
+
+}
+
+.num1 p{
+    font-size: 12px;
+}
+
+.download{
+       background-color: #ffce31;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+.play{
+    display: flex;
+    gap: 20px;
+}
+
+.download img{
+    width: 140px;
+}
+
+.download h1{
+    font-size: 55px;
+    width: 70%;
+    text-align: center;
+    font-weight: 700;
+}
+
+footer{
+   display: flex;
+    height: 30vh;
+    padding: 65px;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.list{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+footer h1{
+    font-size: 22px;
+}
+
+footer p{
+    width: 40%;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.list ul li{
+    list-style: none;
+    line-height: 45px;
+    font-size: 14px;
+}
